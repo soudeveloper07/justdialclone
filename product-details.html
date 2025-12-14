@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTG</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/owl.carousel.2.3.4.css" />
+  <link rel="stylesheet" href="css/bootstrap.5.2.3.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <body>
+    <div class="jd-dropdown-backdrop"></div>
+    <header class="jd-header shadow-sm">
+      <div class="container-fluid">
+        <div class="row align-items-center justify-content-center">
+          <!-- Logo -->
+          <div class="col-md-2 col-xl-1 col-lg-1 col-sm-3 col-2">
+            <a href=""><img src="images/jdlogosvg.png" class="jd-logo" alt="logo" /></a>
+          </div>
+
+          <!-- Location -->
+          <div class="col-md-7 col-xl-6 col-lg-6 col-sm-7 col-8">
+            <div class="main-wrapperform">
+              <div class="jd-input-wrapper d-flex align-items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                  class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin">
+                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                  <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                  <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" />
+                </svg>
+                <input type="text" class="form-control jd-input" placeholder="Mumbai" />
+              </div>
+              <div class="jd-input-wrapper d-flex align-items-center">
+                <input type="text" class="form-control jd-input p-0" placeholder="Search" />
+                <a href="" class="mx-2 audiobtn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_9936_1751)">
+                      <path
+                        d="M9 5C9 4.20435 9.31607 3.44129 9.87868 2.87868C10.4413 2.31607 11.2044 2 12 2C12.7956 2 13.5587 2.31607 14.1213 2.87868C14.6839 3.44129 15 4.20435 15 5V10C15 10.7956 14.6839 11.5587 14.1213 12.1213C13.5587 12.6839 12.7956 13 12 13C11.2044 13 10.4413 12.6839 9.87868 12.1213C9.31607 11.5587 9 10.7956 9 10V5Z"
+                        stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      <path
+                        d="M5 10C5 11.8565 5.7375 13.637 7.05025 14.9497C8.36301 16.2625 10.1435 17 12 17C13.8565 17 15.637 16.2625 16.9497 14.9497C18.2625 13.637 19 11.8565 19 10"
+                        stroke="#CC3814" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M8 21H16" stroke="#CB3814" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                      <path d="M12 17V21" stroke="#CB3814" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_9936_1751">
+                        <rect width="24" height="24" fill="white" />
+                      </clipPath>
+                    </defs>
+                  </svg>
+                </a>
+                <button class="jd-search-btn">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Menu -->
+          <div class="col-md-3 col-xl-5 col-lg-5 col-sm-2 col-2">
+            <div class="d-flex justify-content-md-end justify-content-start align-items-center gap-4 hidemob">
+              <div class="d-flex align-items-center gap-2 jd-menu-item itemhidemenu">
+                <i class="fa-regular fa-envelope position-relative">
+                  <span class="jd-dot"></span>
+                </i>
+                <span>Leads</span>
+              </div>
+
+              <div class="d-flex align-items-center gap-2 jd-menu-item itemhidemenu">
+                <span class="jd-business-tag">BUSINESS</span>
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Free Listing</span>
+              </div>
+
+              <i class="fa-regular fa-bell jd-menu-item itemhidemenu"></i>
+              <div class="mobmenubtn">
+                <a href="" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icon icon-tabler icons-tabler-outline icon-tabler-category">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M4 4h6v6h-6z" />
+                    <path d="M14 4h6v6h-6z" />
+                    <path d="M4 14h6v6h-6z" />
+                    <path d="M17 17m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                  </svg>
+                </a>
+              </div>
+              <button class="logbtn">Login / Sign Up</button>
+            </div>
+          </div>
+        </div>
+        <div class="main-wrapperform defactive">
+          <div class="jd-input-wrapper d-flex align-items-center w-100">
+            <input type="text" class="form-control jd-input p-0" placeholder="Search" />
+            <a href="" class="mx-2 audiobtn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_9936_1751)">
+                  <path
+                    d="M9 5C9 4.20435 9.31607 3.44129 9.87868 2.87868C10.4413 2.31607 11.2044 2 12 2C12.7956 2 13.5587 2.31607 14.1213 2.87868C14.6839 3.44129 15 4.20435 15 5V10C15 10.7956 14.6839 11.5587 14.1213 12.1213C13.5587 12.6839 12.7956 13 12 13C11.2044 13 10.4413 12.6839 9.87868 12.1213C9.31607 11.5587 9 10.7956 9 10V5Z"
+                    stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path
+                    d="M5 10C5 11.8565 5.7375 13.637 7.05025 14.9497C8.36301 16.2625 10.1435 17 12 17C13.8565 17 15.637 16.2625 16.9497 14.9497C18.2625 13.637 19 11.8565 19 10"
+                    stroke="#CC3814" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M8 21H16" stroke="#CB3814" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M12 17V21" stroke="#CB3814" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </g>
+                <defs>
+                  <clipPath id="clip0_9936_1751">
+                    <rect width="24" height="24" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg>
+            </a>
+            <button class="jd-search-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="adbannercommon-section">
+        <div class="adbanner-bg">
+          <a href="">
+            <picture>
+              <source srcset="images/FleetX_BlogBanner.png" type="image/webp" />
+              <source srcset="images/FleetX_BlogBanner.png" type="image/jpeg" />
+              <img src="images/FleetX_BlogBanner.png" alt="ad Image" class="modern-img" loading="lazy"
+                decoding="async" />
+            </picture>
+          </a>
+        </div>
+      </section>
+      <section class="common-section sticky-sec-box">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="pop-breadcrumb-ppd">
+                <a href="#">Mumbai</a>
+                <span class="pop-breadcrumb-sep-ppd">›</span>
+                <a href="#">Plaster Of Paris Dealers in Mumbai</a>
+                <span class="pop-breadcrumb-sep-ppd">›</span>
+                <span>853+ Listings</span>
+              </div>
+              <div class="common-dflex-sec">
+                <h1 class="common-title">
+                  Popular Plaster Of Paris Dealers in Mumbai
+                </h1>
+                <a href="#" class="inline-btnsec"> Reset all filters </a>
+              </div>
+              <div class="cmmon-scroll">
+                <div class="jd-filter-wrap">
+
+                  <!-- Sort By Dropdown -->
+                  <div class="jd-filter jd-has-dropdown">
+                    <button class="jd-filter-btn">
+                      Sort by
+                      <span class="jd-arrow"></span>
+                    </button>
+                    <ul class="jd-dropdown">
+                      <li>Relevance</li>
+                      <li>Top Rated</li>
+                      <li>Latest</li>
+                    </ul>
+                  </div>
+
+                  <button class="jd-filter-btn jd-active">★ Top Rated</button>
+                  <button class="jd-filter-btn"><i class="bi bi-patch-check"></i> Jd Verified</button>
+                  <button class="jd-filter-btn"><i class="fa-solid fa-bolt"></i> Quick Response</button>
+                  <button class="jd-filter-btn jd-disabled"><i class="fa-solid fa-sack-dollar"></i> Deals</button>
+                  <button class="jd-filter-btn"><i class="fa-solid fa-ribbon"></i> Jd Trust</button>
+
+                  <!-- Ratings Dropdown -->
+                  <div class="jd-filter jd-has-dropdown">
+                    <button class="jd-filter-btn">
+                      Ratings
+                      <span class="jd-arrow"></span>
+                    </button>
+                    <ul class="jd-dropdown">
+                      <li>4★ & above</li>
+                      <li>3★ & above</li>
+                      <li>All Ratings</li>
+                    </ul>
+                  </div>
+
+                  <button class="jd-filter-btn jd-outline" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop"
+                    aria-controls="staticBackdrop">
+                    ⚙ All Filters
+                  </button>
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="common-section list-cardsection pt-1">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-9 col-md-12 col-12">
+              <div class="jd-modern-card">
+
+                <!-- LEFT : IMAGE SECTION -->
+                <div class="jd-media-wrap product-jd-media">
+
+                  <div class="jd-image-slider owl-carousel">
+                    <div class="jd-slide"><img src="images/photo1.png"></div>
+                    <div class="jd-slide"><img src="images/photo2.png"></div>
+                    <div class="jd-slide"><img src="images/photo4.png"></div>
+                    <div class="jd-slide"><img src="images/photo3.png"></div>
+                  </div>
+                  <!-- Thumbnail Slider -->
+                  <div class="jd-thumb-slider owl-carousel">
+                    <div class="jd-thumb-item"><img src="images/photo1.png"></div>
+                    <div class="jd-thumb-item"><img src="images/photo2.png"></div>
+                    <div class="jd-thumb-item"><img src="images/photo4.png"></div>
+                    <div class="jd-thumb-item"><img src="images/photo3.png"></div>
+                  </div>
+                  <div class="ask-morebtn">
+                    <a href="javascript:void(0)"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-photo">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M15 8h.01" />
+                        <path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12z" />
+                        <path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5" />
+                        <path d="M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3" />
+                      </svg> Ask More Photos</a>
+                  </div>
+                </div>
+
+                <!-- RIGHT : CONTENT -->
+                <div class="jd-info-wrap">
+                  <div class="comon-flexbox">
+                    <h3 class="jd-title">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-heart">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                          d="M6.979 3.074a6 6 0 0 1 4.988 1.425l.037 .033l.034 -.03a6 6 0 0 1 4.733 -1.44l.246 .036a6 6 0 0 1 3.364 10.008l-.18 .185l-.048 .041l-7.45 7.379a1 1 0 0 1 -1.313 .082l-.094 -.082l-7.493 -7.422a6 6 0 0 1 3.176 -10.215z" />
+                      </svg>
+                      Shivay Cooling Solution
+                    </h3>
+                    <a href="" class="Sherebtn" data-bs-toggle="modal" data-bs-target="#jdLoginModal">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-share-3">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M13 4v4c-6.575 1.028 -9.02 6.788 -10 12c-.037 .206 5.384 -5.962 10 -6v4l8 -7l-8 -7z" />
+                      </svg>
+                    </a>
+                  </div>
+                  <div class="specx-table-wrapper">
+
+                    <div class="specx-table-header">
+                      <h4 class="specx-title">Specification</h4>
+                      <a href="#" class="specx-view-link">View Details</a>
+                    </div>
+
+                    <table class="specx-table">
+                      <tr class="specx-row">
+                        <td class="specx-label">Body Material</td>
+                        <td class="specx-value">PUF</td>
+                      </tr>
+                      <tr class="specx-row">
+                        <td class="specx-label">Color</td>
+                        <td class="specx-value">White</td>
+                      </tr>
+                      <tr class="specx-row">
+                        <td class="specx-label">Finish</td>
+                        <td class="specx-value">Smooth</td>
+                      </tr>
+                      <tr class="specx-row">
+                        <td class="specx-label">Material Grade</td>
+                        <td class="specx-value">Standard</td>
+                      </tr>
+                      <tr class="specx-row">
+                        <td class="specx-label">Shape</td>
+                        <td class="specx-value">Rectangle</td>
+                      </tr>
+                    </table>
+
+                  </div>
+
+                  <div class="commom-pro-para">
+                    <div class="specx-table-header">
+                      <h4 class="specx-title">Description</h4>
+                      <a href="#" class="specx-view-link">View Details</a>
+                    </div>
+                    A versatile and high-quality solution for all your construA versatile and high-quality solution for
+                    all your constrction and plastering needs, this premium gypsum powder ensures a smooth finish and
+                    excellent adhesion.
+                  </div>
+                  <div class="comon-flexbox">
+                    <h3 class="shop-title">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-tags">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                          d="M9.172 5a3 3 0 0 1 2.121 .879l5.71 5.71a3.41 3.41 0 0 1 0 4.822l-3.592 3.592a3.41 3.41 0 0 1 -4.822 0l-5.71 -5.71a3 3 0 0 1 -.879 -2.121v-4.172a3 3 0 0 1 3 -3zm-2.172 4h-.01a1 1 0 1 0 .01 2a1 1 0 0 0 0 -2" />
+                        <path
+                          d="M14.293 5.293a1 1 0 0 1 1.414 0l4.593 4.592a5.82 5.82 0 0 1 0 8.23l-1.592 1.592a1 1 0 0 1 -1.414 -1.414l1.592 -1.592a3.82 3.82 0 0 0 0 -5.402l-4.592 -4.592a1 1 0 0 1 0 -1.414" />
+                      </svg>
+                      Jamaldada Chunawala & Sons
+                    </h3>
+                    <div class="jd-category">
+                      <span>Building Material Dealers</span>
+                      <span>Cement Dealers</span>
+                    </div>
+                  </div>
+                  <div class="jd-meta">
+                    <span class="jd-rating">
+                      4.1 <i class="fa-solid fa-star"></i>
+                    </span>
+                    <span class="jd-count">39 Ratings</span>
+                    <span class="jd-verified">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-rosette-discount-check">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                          d="M5 7.2a2.2 2.2 0 0 1 2.2 -2.2h1a2.2 2.2 0 0 0 1.55 -.64l.7 -.7a2.2 2.2 0 0 1 3.12 0l.7 .7c.412 .41 .97 .64 1.55 .64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58 .23 1.138 .64 1.55l.7 .7a2.2 2.2 0 0 1 0 3.12l-.7 .7a2.2 2.2 0 0 0 -.64 1.55v1a2.2 2.2 0 0 1 -2.2 2.2h-1a2.2 2.2 0 0 0 -1.55 .64l-.7 .7a2.2 2.2 0 0 1 -3.12 0l-.7 -.7a2.2 2.2 0 0 0 -1.55 -.64h-1a2.2 2.2 0 0 1 -2.2 -2.2v-1a2.2 2.2 0 0 0 -.64 -1.55l-.7 -.7a2.2 2.2 0 0 1 0 -3.12l.7 -.7a2.2 2.2 0 0 0 .64 -1.55v-1" />
+                        <path d="M9 12l2 2l4 -4" />
+                      </svg> Verified
+                    </span>
+                  </div>
+                  <div class="comon-flexbox">
+                    <p class="jd-location">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                        <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" />
+                      </svg>
+                      Bapu Khote Street, Pydhonie, Mumbai
+                    </p>
+                    <div class="ratingbtn">
+                      <span>click to Rate: </span>
+                      <div class="ratililist">
+                        <a href="#">
+                          <i class="fa-regular fa-star"></i>
+                        </a>
+                        <a href="#">
+                          <i class="fa-regular fa-star"></i>
+                        </a>
+                        <a href="#">
+                          <i class="fa-regular fa-star"></i>
+                        </a>
+                        <a href="#">
+                          <i class="fa-regular fa-star"></i>
+                        </a>
+                        <a href="#">
+                          <i class="fa-regular fa-star"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <div class="jd-actions">
+                    <button class="jd-btn jd-kM" data-bs-toggle="modal" data-bs-target="#jdLoginModal">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-coin-monero">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                          d="M15 11.414v4.586a1 1 0 0 0 1 1l4.66 .001a10 10 0 0 1 -17.32 0l4.66 -.001l.117 -.007a1 1 0 0 0 .883 -.993v-4.585l2.293 2.292l.094 .083a1 1 0 0 0 1.32 -.083l2.293 -2.293zm2 -8.074a10 10 0 0 1 4.54 11.66h-4.54v-6c0 -.89 -1.077 -1.337 -1.707 -.707l-3.293 3.292l-3.293 -3.292l-.084 -.076c-.637 -.514 -1.623 -.07 -1.623 .783v6h-4.54a9.991 9.991 0 0 1 -.46 -3l.005 -.324a10 10 0 0 1 14.995 -8.336z" />
+                      </svg> know More
+                    </button>
+                    <button class="jd-btn jd-call" data-bs-toggle="modal" data-bs-target="#jdDealModal">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-phone-ringing">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M20 4l-2 2" />
+                        <path d="M22 10.5l-2.5 -.5" />
+                        <path d="M13.5 2l.5 2.5" />
+                        <path
+                          d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2c-8.072 -.49 -14.51 -6.928 -15 -15a2 2 0 0 1 2 -2" />
+                      </svg> Show Number
+                    </button>
+                    <button class="jd-btn jd-wa">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-brand-whatsapp">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+                        <path
+                          d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+                      </svg> WhatsApp
+                    </button>
+                    <button class="jd-btn jd-mail">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-mail-forward">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M12 18h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v7.5" />
+                        <path d="M3 6l9 6l9 -6" />
+                        <path d="M15 18h6" />
+                        <path d="M18 15l3 3l-3 3" />
+                      </svg> Mail
+                    </button>
+                    <button class="jd-btn jd-deal">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-message-circle-question">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                          d="M15.02 19.52c-2.341 .736 -5 .606 -7.32 -.52l-4.7 1l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c1.649 1.407 2.575 3.253 2.742 5.152" />
+                        <path d="M19 22v.01" />
+                        <path d="M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483" />
+                      </svg> Inquiry Now
+                    </button>
+                  </div>
+
+                </div>
+
+              </div>
+              <div class="jd-lead-bar">
+
+                <!-- LEFT TEXT -->
+                <div class="jd-lead-text">
+                  <h3>Looking for Plaster Of Paris Dealers ?</h3>
+                  <p>We'll send you contact details in seconds for free</p>
+                </div>
+
+                <!-- RIGHT FORM -->
+                <form class="jd-lead-form">
+                  <div class="jd-input-wrap">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Name*">
+                  </div>
+
+                  <div class="jd-input-wrap">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <input type="tel" placeholder="Mobile Number*">
+                  </div>
+
+                  <button type="submit" class="jd-lead-btn">
+                    Get Best Deal
+                    <i class="fa-solid fa-angles-right"></i>
+                  </button>
+                </form>
+
+              </div>
+              <div class="common-box">
+                <h2 class="common-title">More from this seller</h2>
+              </div>
+              <div class="jd-card-slider owl-carousel">
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo1.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <div class="btnactiongroup">
+                    <a href="#" class="common-btn">Know More</a>
+                  <a href="#"><img src="images/whatsapp.svg" alt=""></a>  
+                  </div>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo2.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <div class="btnactiongroup">
+                    <a href="#" class="common-btn">Know More</a>
+                  <a href="#"><img src="images/whatsapp.svg" alt=""></a>  
+                  </div>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo3.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <div class="btnactiongroup">
+                    <a href="#" class="common-btn">Know More</a>
+                  <a href="#"><img src="images/whatsapp.svg" alt=""></a>  
+                  </div>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo4.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <div class="btnactiongroup">
+                    <a href="#" class="common-btn">Know More</a>
+                  <a href="#"><img src="images/whatsapp.svg" alt=""></a>  
+                  </div>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo4.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <div class="btnactiongroup">
+                    <a href="#" class="common-btn">Know More</a>
+                  <a href="#"><img src="images/whatsapp.svg" alt=""></a>  
+                  </div>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo4.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <div class="btnactiongroup">
+                    <a href="#" class="common-btn">Know More</a>
+                  <a href="#"><img src="images/whatsapp.svg" alt=""></a>  
+                  </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-12 col-12">
+              <div class="jd-offer-panel">
+
+                <!-- TOP FORM CARD -->
+                <div class="jd-offer-card">
+
+                  <h3 class="jd-offer-title">
+                    Get the List of Top <span>Plaster Of Paris</span> Dealers
+                  </h3>
+
+                  <p class="jd-offer-subtitle">
+                    We’ll send you contact details in seconds for free
+                  </p>
+
+                  <div class="jd-input-box">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Name">
+                  </div>
+
+                  <div class="jd-input-box">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <input type="tel" placeholder="Mobile Number">
+                  </div>
+
+                  <button class="jd-offer-btn">
+                    Get Best Deal
+                    <i class="fa-solid fa-angles-right"></i>
+                  </button>
+
+                </div>
+
+                <!-- RECOMMENDED PRODUCTS -->
+                <div class="jd-product-card">
+
+                  <h4 class="jd-product-title">
+                    Recommended Products For You
+                  </h4>
+
+                  <div class="jd-product-item">
+                    <img src="images/photo1.png" alt="">
+                    <div class="jd-product-info">
+                      <p>Plaster river sandddd</p>
+                      <strong>₹ 520 / Unit</strong>
+                      <button class="jd-outline-btn">View Details</button>
+                    </div>
+                  </div>
+
+                  <div class="jd-product-item">
+                    <img src="images/photo3.png" alt="">
+                    <div class="jd-product-info">
+                      <p>Khatri Gold Plaster of Paris (White)</p>
+                      <strong>₹ 6 – ₹ 64 / Kg</strong>
+                      <button class="jd-outline-btn">View Details</button>
+                    </div>
+                  </div>
+
+                  <button class="jd-view-all-btn">
+                    View All Products
+                  </button>
+
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section class="common-section list-cardsection pt-1">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-9 col-md-12 col-12">
+
+              <div class="custom-tabs-wrapper">
+
+                <!-- Tabs -->
+                <ul class="nav custom-tabs-nav" id="customTab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="tab-overview" data-bs-toggle="tab"
+                      data-bs-target="#content-overview" type="button" role="tab">
+                      Overview
+                    </button>
+                  </li>
+
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-products" data-bs-toggle="tab" data-bs-target="#content-products"
+                      type="button" role="tab">
+                      Products
+                    </button>
+                  </li>
+
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-catalogue" data-bs-toggle="tab" data-bs-target="#content-catalogue"
+                      type="button" role="tab">
+                      Catalogue
+                    </button>
+                  </li>
+
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-business" data-bs-toggle="tab" data-bs-target="#content-business"
+                      type="button" role="tab">
+                      Business Details
+                    </button>
+                  </li>
+
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-photos" data-bs-toggle="tab" data-bs-target="#content-photos"
+                      type="button" role="tab">
+                      Photos
+                    </button>
+                  </li>
+
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="tab-reviews" data-bs-toggle="tab" data-bs-target="#content-reviews"
+                      type="button" role="tab">
+                      Reviews
+                    </button>
+                  </li>
+                </ul>
+
+                <!-- Tab Content -->
+                <div class="tab-content custom-tabs-content">
+                  <div class="tab-pane fade show active" id="content-overview" role="tabpanel">
+                    <div class="common-para mb-4">
+                      <h2 class="business-title">Description</h2>
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ut, quibusdam dolor, sit vel aut
+                        quas quo enim, assumenda adipisci dicta optio sed obcaecati possimus consequuntur inventore!
+                        Quisquam laborum tempore officiis qui ipsum similique suscipit delectus maxime saepe dolorem
+                        error accusantium incidunt, deleniti porro voluptas ipsam, beatae voluptates repellendus magni
+                        alias, ducimus voluptate. Error ipsa id quibusdam veritatis fuga quisquam cum ut quasi nemo
+                        dignissimos dolorum provident ipsum necessitatibus, odio cumque eum atque nesciunt, in delectus
+                        excepturi. Eos doloremque dolor mollitia deserunt ipsum et maiores pariatur! Voluptates
+                        asperiores laboriosam vero. Tempora voluptates aliquam nostrum, debitis eligendi fugiat delectus
+                        repellendus dolor dignissimos unde illo non exercitationem est reprehenderit eius, voluptate in
+                        molestias animi nulla sed at tempore, architecto officiis. Pariatur cum hic odit quisquam autem
+                        debitis quas doloremque dolores, sed beatae ullam blanditiis consequatur corporis itaque,
+                        reiciendis ipsa laudantium adipisci? Ab quis id tempora provident amet facilis soluta est
+                        adipisci eaque.</p>
+                    </div>
+                    <div class="lokk-wrapper">
+                      <div class="lokk-content">
+                        <h2 class="lokk-title">
+                          GKM LADDERS – Trusted Manufacturer of Aluminium Ladders & Scaffolding Systems in South India
+                        </h2>
+
+
+                        <p class="lokk-desc">
+                          GKM Ladders, headquartered in Chennai, Tamil Nadu, is a reputed manufacturer and supplier of
+                          aluminium ladders, scaffolding systems, and material handling equipment designed for
+                          industrial, commercial, and infrastructure applications.
+                        </p>
+
+
+                        <p class="lokk-desc">
+                          With a strong presence across Tamil Nadu and neighboring states, GKM Ladders has earned the
+                          trust of builders, contractors, maintenance teams, and industrial operators by delivering
+                          customized designs, quick delivery, and professional service.
+                        </p>
+
+
+                        <ul class="lokk-list">
+                          <li><i class="fa-regular fa-circle-check"></i> Premium Build Quality – High‑grade aluminium
+                            alloys</li>
+                          <li><i class="fa-regular fa-circle-check"></i> Wide Product Range – Ladders, towers &
+                            scaffolding</li>
+                          <li><i class="fa-regular fa-circle-check"></i> Safety First – Engineered for industrial
+                            standards</li>
+                          <li><i class="fa-regular fa-circle-check"></i> Custom Solutions – Made to project requirements
+                          </li>
+                          <li><i class="fa-regular fa-circle-check"></i> Affordable Pricing – Competitive & reliable
+                          </li>
+                        </ul>
+                      </div>
+
+
+                      <div class="lokk-image">
+                        <img src="images/photo3.png" alt="GKM Ladders" />
+                      </div>
+                    </div>
+                    <div class="specx-table-wrapper">
+
+                      <div class="specx-table-header">
+                        <h4 class="specx-title">Specification</h4>
+                        <a href="#" class="specx-view-link">View Details</a>
+                      </div>
+
+                      <table class="specx-table">
+                        <tr class="specx-row">
+                          <td class="specx-label">Body Material</td>
+                          <td class="specx-value">PUF</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Color</td>
+                          <td class="specx-value">White</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Finish</td>
+                          <td class="specx-value">Smooth</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Material Grade</td>
+                          <td class="specx-value">Standard</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Shape</td>
+                          <td class="specx-value">Rectangle</td>
+                        </tr>
+                      </table>
+
+                    </div>
+                  </div>
+
+                  <div class="tab-pane fade" id="content-products" role="tabpanel">
+                    <div class="common-para mb-4">
+                      <h2 class="business-title">Description</h2>
+                      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Et ut, quibusdam dolor, sit vel aut
+                        quas quo enim, assumenda adipisci dicta optio sed obcaecati possimus consequuntur inventore!
+                        Quisquam laborum tempore officiis qui ipsum similique suscipit delectus maxime saepe dolorem
+                        error accusantium incidunt, deleniti porro voluptas ipsam, beatae voluptates repellendus magni
+                        alias, ducimus voluptate. Error ipsa id quibusdam veritatis fuga quisquam cum ut quasi nemo
+                        dignissimos dolorum provident ipsum necessitatibus, odio cumque eum atque nesciunt, in delectus
+                        excepturi. Eos doloremque dolor mollitia deserunt ipsum et maiores pariatur! Voluptates
+                        asperiores laboriosam vero. Tempora voluptates aliquam nostrum, debitis eligendi fugiat delectus
+                        repellendus dolor dignissimos unde illo non exercitationem est reprehenderit eius, voluptate in
+                        molestias animi nulla sed at tempore, architecto officiis. Pariatur cum hic odit quisquam autem
+                        debitis quas doloremque dolores, sed beatae ullam blanditiis consequatur corporis itaque,
+                        reiciendis ipsa laudantium adipisci? Ab quis id tempora provident amet facilis soluta est
+                        adipisci eaque.</p>
+                    </div>
+                    <div class="specx-table-wrapper">
+
+                      <div class="specx-table-header">
+                        <h4 class="specx-title">Specification</h4>
+                        <a href="#" class="specx-view-link">View Details</a>
+                      </div>
+
+                      <table class="specx-table">
+                        <tr class="specx-row">
+                          <td class="specx-label">Body Material</td>
+                          <td class="specx-value">PUF</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Color</td>
+                          <td class="specx-value">White</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Finish</td>
+                          <td class="specx-value">Smooth</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Material Grade</td>
+                          <td class="specx-value">Standard</td>
+                        </tr>
+                        <tr class="specx-row">
+                          <td class="specx-label">Shape</td>
+                          <td class="specx-value">Rectangle</td>
+                        </tr>
+                      </table>
+
+                    </div>
+                  </div>
+
+                  <div class="tab-pane fade" id="content-catalogue" role="tabpanel">
+                     <h2 class="business-title">Catalogue</h2>
+                    <div class="llok-card-slider owl-carousel">
+                      <div class="lokk-card">
+                        <div class="lokk-card-top">
+                          <img src="images/ima.png" alt="Factory">
+                          <div class="lokk-share">
+                            <a href="">
+                            <i class="fa-solid fa-share-nodes"></i> Share</a></div>
+                        </div>
+                        <div class="lokk-card-footer">
+                          <h4>Catalogue 3</h4>
+                          <small>1 Photos</small>
+                        </div>
+                      </div>
+                       <div class="lokk-card">
+                        <div class="lokk-card-top">
+                          <img src="images/ima.png" alt="Factory">
+                          <div class="lokk-share">
+                            <a href="">
+                            <i class="fa-solid fa-share-nodes"></i> Share</a></div>
+                        </div>
+                        <div class="lokk-card-footer">
+                          <h4>Catalogue 3</h4>
+                          <small>1 Photos</small>
+                        </div>
+                      </div>
+                       <div class="lokk-card">
+                        <div class="lokk-card-top">
+                          <img src="images/ima.png" alt="Factory">
+                          <div class="lokk-share">
+                            <a href="">
+                            <i class="fa-solid fa-share-nodes"></i> Share</a></div>
+                        </div>
+                        <div class="lokk-card-footer">
+                          <h4>Catalogue 3</h4>
+                          <small>1 Photos</small>
+                        </div>
+                      </div>
+                       <div class="lokk-card">
+                        <div class="lokk-card-top">
+                          <img src="images/ima.png" alt="Factory">
+                          <div class="lokk-share">
+                            <a href="">
+                            <i class="fa-solid fa-share-nodes"></i> Share</a></div>
+                        </div>
+                        <div class="lokk-card-footer">
+                          <h4>Catalogue 3</h4>
+                          <small>1 Photos</small>
+                        </div>
+                      </div>
+                       <div class="lokk-card">
+                        <div class="lokk-card-top">
+                          <img src="images/ima.png" alt="Factory">
+                          <div class="lokk-share">
+                            <a href="">
+                            <i class="fa-solid fa-share-nodes"></i> Share</a></div>
+                        </div>
+                        <div class="lokk-card-footer">
+                          <h4>Catalogue 3</h4>
+                          <small>1 Photos</small>
+                        </div>
+                      </div>
+                       <div class="lokk-card">
+                        <div class="lokk-card-top">
+                          <img src="images/ima.png" alt="Factory">
+                          <div class="lokk-share">
+                            <a href="">
+                            <i class="fa-solid fa-share-nodes"></i> Share</a></div>
+                        </div>
+                        <div class="lokk-card-footer">
+                          <h4>Catalogue 3</h4>
+                          <small>1 Photos</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane fade" id="content-business" role="tabpanel">
+                    <div class="business-details-card">
+
+                      <h3 class="business-title">Business Statutory Details</h3>
+
+                      <div class="details-grid">
+
+                        <div class="detail-item">
+                          <span class="detail-label">Legal Name</span>
+                          <span class="detail-value">Siddharth Hemant Shah</span>
+                        </div>
+
+                        <div class="detail-item">
+                          <span class="detail-label">Year of Establishment</span>
+                          <span class="detail-value">2016</span>
+                        </div>
+
+                        <div class="detail-item">
+                          <span class="detail-label">No of Employee</span>
+                          <span class="detail-value">Less than 10</span>
+                        </div>
+
+                        <div class="detail-item">
+                          <span class="detail-label">Turn Over</span>
+                          <span class="detail-value">11 – 25 Lakhs</span>
+                        </div>
+
+                        <div class="detail-item">
+                          <span class="detail-label">GSTIN</span>
+                          <span class="detail-value">27BMXPS9417H1Z3</span>
+                        </div>
+
+                        <div class="detail-item">
+                          <span class="detail-label">Mode of Payment</span>
+                          <span class="detail-value">Cash, UPI, PhonePe</span>
+                        </div>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                  <div class="tab-pane fade" id="content-photos" role="tabpanel">
+                    <div class="apm-grid">
+                      <div class="apm-item"><img src="images/photo1.png" alt="Photo 1"></div>
+                      <div class="apm-item"><img src="images/photo2.png" alt="Photo 2"></div>
+                      <div class="apm-item"><img src="images/photo3.png" alt="Photo 3"></div>
+                      <div class="apm-item"><img src="images/photo4.png" alt="Photo 4"></div>
+                      <div class="apm-item"><img src="images/photo1.png" alt="Photo 5"></div>
+                      <div class="apm-item"><img src="images/photo3.png" alt="Photo 6"></div>
+                    </div>
+                  </div>
+
+                  <div class="tab-pane fade" id="content-reviews" role="tabpanel">
+                     <h2 class="business-title">Ratings and Reviews</h2>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-12 col-12">
+              <div class="contact-card">
+
+                <div class="contact-section">
+                  <h6 class="section-title">Contact</h6>
+
+                  <a href="tel:9864233349" class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    9864233349
+                  </a>
+
+                  <a href="https://wa.me/919864233349" class="contact-item">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    WhatsApp
+                  </a>
+                </div>
+
+                <div class="contact-section">
+                  <h6 class="section-title">Address</h6>
+
+                  <div class="address-text">
+                    Survey No 84/2, Wavre Village,<br>
+                    Behind Old Hospital, Taloja<br>
+                    Ambarnath Road, Taloja MIDC,<br>
+                    Navi Mumbai – 410208, Maharashtra
+                  </div>
+
+                  <div class="action-links">
+                    <a href="#" class="action-item">
+                      <i class="fa-solid fa-location-dot"></i>
+                      Get Directions
+                    </a>
+
+                    <a href="#" class="action-item">
+                      <i class="fa-regular fa-copy"></i>
+                      Copy
+                    </a>
+                  </div>
+                </div>
+
+                <div class="contact-section border-top">
+                  <a href="#" class="list-item">
+                    <i class="fa-regular fa-clock"></i>
+                    Open until 10:30 pm
+                  </a>
+
+                  <a href="#" class="list-item">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    Suggest New Timings
+                  </a>
+
+                  <a href="#" class="list-item">
+                    <i class="fa-regular fa-envelope"></i>
+                    Send Enquiry By Email
+                  </a>
+
+                  <a href="#" class="list-item">
+                    <i class="fa-regular fa-message"></i>
+                    Get info via SMS/Email
+                  </a>
+
+                  <a href="#" class="list-item">
+                    <i class="fa-solid fa-share-nodes"></i>
+                    Share
+                  </a>
+
+                  <a href="#" class="list-item">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    Edit this Listing
+                  </a>
+
+                  <a href="#" class="list-item">
+                    <i class="fa-solid fa-globe"></i>
+                    Visit our Website
+                  </a>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="common-section">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-12 col-12">
+              <div class="common-box">
+                <h2 class="common-title">Similar Product/Services</h2>
+              </div>
+              <div class="jd-card-slider owl-carousel">
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo1.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <a href="#" class="common-btn">Know More</a>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo2.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <a href="#" class="common-btn">Know More</a>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo3.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <a href="#" class="common-btn">Know More</a>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo4.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <a href="#" class="common-btn">Know More</a>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo4.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <a href="#" class="common-btn">Know More</a>
+                  </div>
+                </div>
+
+                <div class="jd-card-item">
+                  <div class="jd-card-image">
+                    <img src="images/photo4.png" alt="">
+                  </div>
+                  <div class="jd-card-content">
+                    <h5 class="jd-card-company">ARADHYA ENTERPRISES</h5>
+                    <p class="jd-card-title">Contractors for Puf Panels</p>
+                    <span class="jd-card-location">Banda, Uttar Pradesh</span>
+                    <a href="#" class="common-btn">Know More</a>
+                  </div>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="common-section">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-12 col-12">
+              <div class="common-boxparasec">
+                <h3>Build your false ceiling by purchasing POP from plaster of Paris dealers in Mumbai</h3>
+                <p>Plaster of Paris is a quick-setting gypsum plaster that comprises calcium sulphate hemihydrate, an
+                  extremely fine white powder that hardens when moistened and left to dry. Plaster of Paris can be easi
+                </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit delectus neque quam quia, officia
+                  dolorum eum, vero, cum dolor sunt quibusdam quasi? Mollitia blanditiis veniam debitis dolor itaque
+                  quaerat repudiandae?</p>
+                <h2>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur, facere.</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio labore cupiditate sapiente accusamus.
+                  Aliquam et vero blanditiis incidunt, aliquid temporibus veritatis nemo eligendi ut placeat?
+                  Accusantium id magni rem, facilis tempore excepturi, temporibus mollitia quo alias numquam consectetur
+                  ad cum quos facere vero enim tenetur totam! Magni ipsum totam corrupti iste fuga odio molestiae, a
+                  delectus distinctio quo aspernatur voluptas possimus. Perferendis sapiente qui ea sunt rerum
+                  blanditiis, a, hic fugit ipsa, repellendus veritatis? Necessitatibus facere similique rem laborum
+                  dignissimos enim ipsam cum minus? Doloremque sed beatae dolores minima necessitatibus itaque iusto
+                  neque dolor inventore atque harum, velit nulla nisi.</p>
+                <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, natus.</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi dicta eveniet tempora iusto
+                  blanditiis quidem accusantium voluptatem, incidunt eum in impedit quos, vero aliquid deserunt delectus
+                  iure, explicabo molestias hic voluptates aliquam cum quam. Officiis delectus, est, alias corrupti
+                  adipisci magnam suscipit ipsa iure eos minus illum. Exercitationem, explicabo error minima culpa
+                  eveniet, perspiciatis aut dolorum numquam rerum fugit ratione quam? Omnis obcaecati dolore saepe autem
+                  culpa voluptates consequuntur ea explicabo praesentium sed fugit magnam vero enim architecto, commodi
+                  inventore, atque quasi deleniti, illum nihil neque? Distinctio vero blanditiis provident magnam, dicta
+                  nam maxime sed dolor veniam, eveniet accusamus obcaecati vitae reprehenderit atque. Est dicta vitae
+                  unde nisi eligendi labore doloremque sequi inventore itaque! Illo ipsa voluptatibus qui perferendis
+                  saepe atque optio aliquid voluptatem est voluptas maiores dignissimos voluptate alias dolorem culpa
+                  facere quasi iure vitae, animi tempore deleniti. Nemo, nobis vitae. Porro rem, culpa alias fuga, cum
+                  aut deleniti sunt provident nesciunt odio dolore vel dolores eos aliquam fugit.</p>
+                <ul>
+                  <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate veniam, consectetur
+                    dignissimos commodi placeat ab error quia adipisci voluptates accusamus officiis non quibusdam
+                    debitis magnam assumenda, aliquid asperiores eaque tempora! Excepturi illum corrupti deleniti non
+                    pariatur culpa, molestiae asperiores mollitia?</li>
+                  <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate veniam, consectetur
+                    dignissimos commodi placeat ab error quia adipisci voluptates accusamus officiis non quibusdam
+                    debitis magnam assumenda, aliquid asperiores eaque tempora! Excepturi illum corrupti deleniti non
+                    pariatur culpa, molestiae asperiores mollitia?</li>
+                  <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate veniam, consectetur
+                    dignissimos commodi placeat ab error quia adipisci voluptates accusamus officiis non quibusdam
+                    debitis magnam assumenda, aliquid asperiores eaque tempora! Excepturi illum corrupti deleniti non
+                    pariatur culpa, molestiae asperiores mollitia?</li>
+                  <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate veniam, consectetur
+                    dignissimos commodi placeat ab error quia adipisci voluptates accusamus officiis non quibusdam
+                    debitis magnam assumenda, aliquid asperiores eaque tempora! Excepturi illum corrupti deleniti non
+                    pariatur culpa, molestiae asperiores mollitia?</li>
+                  <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate veniam, consectetur
+                    dignissimos commodi placeat ab error quia adipisci voluptates accusamus officiis non quibusdam
+                    debitis magnam assumenda, aliquid asperiores eaque tempora! Excepturi illum corrupti deleniti non
+                    pariatur culpa, molestiae asperiores mollitia?</li>
+                  <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptate veniam, consectetur
+                    dignissimos commodi placeat ab error quia adipisci voluptates accusamus officiis non quibusdam
+                    debitis magnam assumenda, aliquid asperiores eaque tempora! Excepturi illum corrupti deleniti non
+                    pariatur culpa, molestiae asperiores mollitia?</li>
+                </ul>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit, quae autem, error esse perspiciatis
+                  alias eveniet ut aut adipisci rem sapiente modi laudantium dicta expedita ea at blanditiis dolor
+                  quisquam nulla rerum accusamus voluptatem corporis! Perferendis eaque praesentium ducimus quaerat eos
+                  veritatis sapiente ipsum quisquam voluptatibus qui, quidem in recusandae. Voluptas, quia ipsa! Odit
+                  tempora officiis pariatur quas excepturi, eos ipsum vitae rerum delectus, facilis eveniet cumque
+                  aperiam molestiae totam quibusdam mollitia itaque ex tempore cupiditate. Vero ex omnis facilis.
+                  Voluptatem, et excepturi. Ullam, eum dolores aut officiis commodi dolorem ipsa animi ad perspiciatis
+                  labore? Sapiente nisi quis nulla minima tenetur repellat unde exercitationem, ab voluptatem atque!
+                  Officia, <a href="">consequatur eligendi atque magnam dolorum cupiditate porro excepturi accusantium
+                    commodi delectus iste sit eaque, sunt molestiae? Magnam, obcaecati animi. Eveniet perferendis iste
+                    maiores? Excepturi provident porro,</a> aliquid corporis natus sequi, sit fuga animi consectetur
+                  quis dolor reprehenderit optio iste vero! Recusandae dolore officia, ad deleniti pariatur sit modi
+                  voluptatem mollitia deserunt ex repellat, ea ipsum aliquid at optio esse ipsam nesciunt. Corrupti quas
+                  dolorum praesentium delectus fugiat cumque nemo iure accusamus accusantium? Deleniti modi, esse omnis
+                  reprehenderit laboriosam nisi itaque nam voluptatum?</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer-section common-section pb-0">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-lg-3 col-md-5 col-12">
+            <div class="footer-box">
+              <h5 class="foot-title">Quick Links</h5>
+              <div class="main-footerlist">
+                <ul class="foot-list">
+                  <li>
+                    <a href="javascript:void(0)">About us
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Advertise
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Investor Relations
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Media
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">We're hiring
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Testimonials
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Customer Care
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Feedback
+                    </a>
+                  </li>
+                </ul>
+                <ul class="foot-list">
+                  <li>
+                    <a href="javascript:void(0)">Free Listing
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Business Badge
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">What's New
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Jd Collection
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Report a Bug
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Client Success Videos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">B2B Sitemap
+                    </a>
+                  </li>
+                  <li>
+                    <a href="javascript:void(0)">Listed on Sitemap
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-9 col-md-7 col-12">
+            <div class="footer-box">
+              <h5 class="foot-title">Quick Links</h5>
+              <ul class="bigfoot-list foot-list">
+                <li>
+                  <a href="javascript:void(0)">About us
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Advertise
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Investor Relations
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Media
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">We're hiring
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Testimonials
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Customer Care
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Feedback
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">About us
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Advertise
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Investor Relations
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Media
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">We're hiring
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Testimonials
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Customer Care
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Feedback
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">About us
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Advertise
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Investor Relations
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Media
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">We're hiring
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Testimonials
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Customer Care
+                  </a>
+                </li>
+                <li>
+                  <a href="javascript:void(0)">Feedback
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="copypara">
+            Copyrights 2008-25. All Rights Reserved. <a href="#">Privacy</a> <a href="#">Terms</a> <a
+              href="#">Infringement</a>.
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- all modal start  -->
+    <!-- filter modal -->
+    <div class="offcanvas offcanvas-end filtercanvas" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
+      aria-labelledby="staticBackdropLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="staticBackdropLabel">MORE FILTERS</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="jd-filter-panel">
+
+          <!-- Quick Filters -->
+          <div class="jd-filter-group">
+            <h4 class="jd-filter-title">Quick Filters</h4>
+
+            <div class="jd-filter-options">
+              <button class="jd-chip jd-chip-active">
+                ★ Top Rated
+              </button>
+
+              <button class="jd-chip">
+                <i class="bi bi-patch-check"></i> Jd Verified
+              </button>
+
+              <button class="jd-chip">
+                <i class="fa-solid fa-bolt"></i> Quick Response
+              </button>
+
+              <button class="jd-chip jd-chip-disabled">
+                <i class="fa-solid fa-sack-dollar"></i> Deals
+              </button>
+
+              <button class="jd-chip">
+                <i class="fa-solid fa-ribbon"></i> Jd Trust
+              </button>
+            </div>
+          </div>
+
+          <!-- Sort By -->
+          <div class="jd-filter-group">
+            <h4 class="jd-filter-title">Sort by</h4>
+
+            <div class="jd-filter-options">
+              <button class="jd-chip">Relevance</button>
+              <button class="jd-chip">Rating</button>
+              <button class="jd-chip">Popular</button>
+              <button class="jd-chip">Distance</button>
+            </div>
+          </div>
+
+          <!-- Ratings -->
+          <div class="jd-filter-group">
+            <h4 class="jd-filter-title">Ratings</h4>
+
+            <div class="jd-filter-options">
+              <button class="jd-chip">Any</button>
+              <button class="jd-chip">3.5+</button>
+              <button class="jd-chip">4.0+</button>
+              <button class="jd-chip">4.5+</button>
+              <button class="jd-chip">5.0</button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+      <div class="offcanvasmodal-footer">
+        <button type="button" class="btn common-btn">Reset Filters
+        </button>
+        <button type="button" class="btn common-Bgbtn">Apply Filters</button>
+      </div>
+    </div>
+    <!-- filter modal end-->
+    <div class="modal fade jdmodal-auth-modal" id="jdLoginModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content jdmodal-auth-content">
+
+          <div class="jdmodal-auth-body">
+
+            <h5 class="jdmodal-auth-title">Welcome</h5>
+            <p class="jdmodal-auth-subtitle">Login for a seamless experience</p>
+
+            <form>
+              <div class="jdmodal-form-group">
+                <input type="text" class="jdmodal-input" placeholder="Name*">
+              </div>
+
+              <div class="jdmodal-form-group">
+                <input type="tel" class="jdmodal-input" placeholder="Enter Mobile Number*">
+                <small class="jdmodal-note">* Indicates mandatory fields</small>
+              </div>
+
+              <div class="jdmodal-checkbox">
+                <input type="checkbox" id="jdmodalTerms">
+                <label for="jdmodalTerms">
+                  I agree to <a href="#">Terms and Conditions</a> &
+                  <a href="#">Privacy Policy</a>
+                </label>
+              </div>
+
+              <button type="submit" class="jdmodal-btn-primary">
+                Continue
+              </button>
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade jd-deal-modal" id="jdDealModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content jd-deal-content">
+
+          <button type="button" class="jd-close-btn" data-bs-dismiss="modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+
+          <div class="jd-deal-wrapper">
+
+            <!-- LEFT PANEL -->
+            <div class="jd-deal-left">
+              <h4>Contact Information</h4>
+              <div class="jd-phone">
+                <i class="fa-solid fa-phone"></i>
+                07947432803
+              </div>
+            </div>
+
+            <!-- RIGHT PANEL -->
+            <div class="jd-deal-right">
+              <h3>
+                Get the list of best<br>
+                <span>Plaster Of Paris Dealers</span>
+              </h3>
+
+              <form>
+                <div class="jd-input-wrap">
+                  <i class="fa-solid fa-user"></i>
+                  <input type="text" placeholder="Name">
+                </div>
+
+                <div class="jd-input-wrap">
+                  <i class="fa-solid fa-mobile-screen"></i>
+                  <input type="tel" placeholder="Mobile">
+                </div>
+
+                <button class="jd-deal-btn">
+                  Get Best Deal
+                  <i class="fa-solid fa-angles-right"></i>
+                </button>
+              </form>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+      <div class="offcanvas-header">
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <div class="ux-menu-wrapper">
+
+          <div class="ux-menu-header">
+            <h3 class="ux-menu-title">Sign in</h3>
+            <div class="ux-profile-icon">
+              <i class="fa-solid fa-user"></i>
+            </div>
+          </div>
+
+          <div class="ux-chip-group">
+            <a href="#" class="ux-chip ux-chip-saved">Saved</a>
+            <a href="#" class="ux-chip ux-chip-fav">Favorites</a>
+            <a href="#" class="ux-chip ux-chip-interest">Interests</a>
+          </div>
+
+          <nav class="ux-menu-links">
+
+            <a href="#" class="ux-link ux-link-language">
+              <i class="fa-solid fa-globe"></i>
+              <span>English</span>
+              <small>Change Language</small>
+            </a>
+
+            <a href="#" class="ux-link ux-link-leads">
+              <i class="fa-regular fa-envelope"></i>
+              <span>Leads</span>
+            </a>
+
+            <a href="#" class="ux-link ux-link-business">
+              <i class="fa-solid fa-store"></i>
+              <span>List your Business</span>
+              <em class="ux-badge-free">Free</em>
+            </a>
+
+            <a href="#" class="ux-link ux-link-ads">
+              <i class="fa-solid fa-bullhorn"></i>
+              <span>Advertise</span>
+            </a>
+
+            <a href="#" class="ux-link ux-link-transaction">
+              <i class="fa-regular fa-calendar"></i>
+              <span>My Transactions</span>
+            </a>
+
+          </nav>
+
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- all modal end  -->
+
+    <script src="js/jquery.3.6.4.min.js"></script>
+    <script src="js/bootstrap.5.2.3.min.js"></script>
+    <script src="js/owl.carousel.2.3.4.min.js"></script>
+
+    <script src="js/main.js"></script>
+  </body>
+
+</html>

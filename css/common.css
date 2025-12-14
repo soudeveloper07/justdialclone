@@ -1,0 +1,397 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oxanium:wght@200..800&display=swap");
+
+* {
+  -moz-box-sizing: border-box;
+  -o-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  padding: 0px;
+  margin: 0px;
+}
+
+*:focus,
+*:focus-visible {
+  outline: none;
+}
+
+:root {
+  --Lato-font: "Lato", sans-serif;
+  --Oxanium-font: "Oxanium", sans-serif;
+
+  --font-awesome: "Font Awesome 6 free";
+  --bootstrap-icon: "bootstrap-icons";
+
+  --transition-05s: all ease-in-out 0.5s;
+  --transition-08s: all ease-in-out 0.8s;
+
+  --main-color: 255, 77, 0;
+  /* rgba(255, 77, 0, 1) */
+  --second-color: 0, 13, 255;
+  /* rgba(0, 13, 255, 1) */
+  --third-color: 107, 114, 128;
+  /* rgba(107, 114, 128, 1) */
+  --fourth-color: 2, 124, 10;
+  /* rgba(2, 124, 10, 1) */
+  --white-color: 255, 255, 255;
+  --black-color: 0, 0, 0;
+}
+
+ol,
+ul,
+dl {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+a {
+  display: inline-block;
+  outline: none;
+}
+
+a,
+a:hover,
+a:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:visited {
+  color: inherit;
+}
+
+img,
+.img-fluid {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  pointer-events: none;
+}
+
+body {
+  font-family: var(--Lato-font);
+}
+
+.head-pt {
+  padding-top: 170px;
+}
+
+.common-section {
+  padding: 30px 0px;
+  position: relative;
+  overflow: hidden;
+}
+
+.common-section > *,
+.banner-inner-section > *,
+.footer-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+.banner-section .row,
+.common-section .row,
+.footer-section .row,
+.quote-box .row,
+.modalPopup .row {
+  gap: 24px 0px;
+}
+
+.common-title,
+.common-box > h2,
+.common-section .common-box > h2 {
+  margin-bottom: 0px;
+  text-transform: capitalize;
+  position: relative;
+  color: rgba(var(--black-color), 1);
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.common-para,
+.common-box > div.common-para {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  position: relative;
+  color: rgba(var(--main-color), 1);
+  font-weight: 300;
+  margin: 0px 0px;
+  line-height: 100%;
+  font-size: 16.18px;
+}
+
+.common-para p,
+.common-box > div p {
+  margin-bottom: 0px;
+}
+
+.common-para p:not(:last-child),
+.common-box > div p:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.common-para ul,
+.common-box > div.common-para ul {
+  display: grid;
+  gap: 6px;
+}
+
+.common-para ul li,
+.common-box > div.common-para ul li {
+  position: relative;
+  font-size: 15px;
+  padding-left: 14px;
+}
+
+.common-para ul li::before,
+.common-box > div.common-para ul li::before {
+  content: "";
+  position: absolute;
+  inset: 0px;
+  display: inline-block;
+  width: var(--ehw-cul);
+  height: var(--ehw-cul);
+  border-radius: 50%;
+  background: rgba(var(--black-color), 0.4);
+  --ehw-cul: 5px;
+  margin-top: 10px;
+}
+
+/* All type btn start */
+
+.common-btn,
+.common-btn:visited {
+  --common-btn-transition: var(--transition-08s);
+  transition: var(--common-btn-transition);
+  border: 1px solid var(--boco-btn);
+  background: var(--bg-btn);
+  color: var(--common-btn-color);
+  position: relative;
+  text-transform: capitalize;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.1;
+  padding: 10px 18px;
+  overflow: hidden;
+}
+.common-Bgbtn,
+.common-Bgbtn:visited {
+  --common-btn-transition: var(--transition-08s);
+  transition: var(--common-btn-transition);
+  border: 1px solid var(--boco-btn);
+  background: var(--bg-btn);
+  color: var(--common-btn-color);
+  position: relative;
+  text-transform: capitalize;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.1;
+  padding: 10px 18px;
+  overflow: hidden;
+}
+.common-btn {
+  --boco-btn: rgba(var(--main-color), 1);
+  --bg-btn: rgba(var(--main-color), 0.1);
+  --common-btn-color: rgba(var(--main-color), 1);
+  transition: var(--common-btn-transition);
+}
+.common-Bgbtn {
+  --boco-btn: rgba(var(--second-color), 1);
+  --bg-btn: rgba(var(--second-color), 0.1);
+  --common-btn-color: rgba(var(--second-color), 1);
+  transition: var(--common-btn-transition);
+}
+
+.common-btn:hover,
+.common-btn:first-child:active,
+.common-btn:active,
+.common-btn:focus,
+:not(.btn-check) + .common-btn:active,
+.common-btn:focus-visible,
+button.common-btn:focus:not(:focus-visible),
+.common-btn:first-child:hover {
+  --boco-btn: rgba(var(--main-color), 1);
+  --bg-btn: rgba(var(--white-color), 1);
+  --common-btn-color: rgba(var(--main-color), 1);
+  background: var(--bg-btn);
+  border-color: var(--boco-btn);
+  color: var(--common-btn-color);
+  transition: var(--common-btn-transition);
+}
+.common-Bgbtn:hover,
+.common-Bgbtn:first-child:active,
+.common-Bgbtn:active,
+.common-Bgbtn:focus,
+:not(.btn-check) + .common-Bgbtn:active,
+.common-Bgbtn:focus-visible,
+button.common-Bgbtn:focus:not(:focus-visible),
+.common-Bgbtn:first-child:hover {
+  --boco-btn: rgba(var(--second-color), 1);
+  --bg-btn: rgba(var(--white-color), 1);
+  --common-btn-color: rgba(var(--second-color), 1);
+  background: var(--bg-btn);
+  border-color: var(--boco-btn);
+  color: var(--common-btn-color);
+  transition: var(--common-btn-transition);
+}
+/* All type btn end */
+
+@media (max-width: 1366px) {
+  .common-section {
+    padding: 20px 0px;
+  }
+  .common-title,
+  .common-box > h2,
+  .common-section .common-box > h2 {
+    font-size: 26px;
+  }
+}
+@media (max-width: 1199px) {
+  .common-title,
+  .common-box > h2,
+  .common-section .common-box > h2 {
+    font-size: 24px;
+  }
+
+  .common-para,
+  .common-box > div.common-para {
+    font-size: 14px;
+  }
+
+  .common-section,
+  .common-section.WSWO-section.service-page,
+  .common-section.AOSHPS-section.about-page {
+    padding: 20px 0px;
+  }
+}
+
+@media (max-width: 991px) {
+}
+
+@media (max-width: 767px) {
+  .common-btn,
+  .common-Bgbtn {
+    font-size: 14px;
+  }
+
+  .head-pt {
+    padding-top: 160px;
+  }
+
+  .common-title,
+  .common-box > h2,
+  .common-section .common-box > h2 {
+    font-size: 24px;
+  }
+
+  .common-para,
+  .common-box > div.common-para {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 580px) {
+  .head-pt {
+    padding-top: 120px;
+  }
+
+  .common-title,
+  .common-box > h2,
+  .common-section .common-box > h2 {
+    font-size: 16px;
+  }
+
+  .common-para,
+  .common-box > div.common-para {
+    font-size: 13px;
+  }
+}
+body.jd-scroll-lock {
+  overflow: hidden;
+  height: 100vh;
+  touch-action: none;
+}
+
+.jd-dropdown-backdrop {
+  position: fixed;
+  inset: 0;
+  background: transparent;
+  z-index: 9998;
+  display: none;
+}
+
+
+
+.owl-carousel .owl-nav {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  position: absolute;
+  top: 50%;
+}
+.owl-carousel .owl-nav button.owl-prev,
+.owl-carousel .owl-nav button.owl-next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(var(--white-color), 1);
+  border: 1px solid rgba(var(--main-color), 1);
+  color: rgba(var(--main-color), 1);
+  font-size: 15px;
+  backdrop-filter: blur(10px);
+  border-radius: 4px;
+}
+.owl-carousel .owl-nav button.owl-prev {
+  border-top-left-radius: 0px;
+  border-bottom-left-radius: 0px;
+  border-left: 0;
+}
+.owl-carousel .owl-nav button.owl-next {
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+  border-right: 0;
+}
+.owl-carousel .owl-nav button.owl-prev.disabled,
+.owl-carousel .owl-nav button.owl-next.disabled {
+  opacity: 0.5;
+}
+
+/* ===== Owl Dots Custom Design ===== */
+.owl-dots{
+  text-align:center;
+  margin-top:20px;
+}
+
+.owl-dot{
+  display:inline-block;
+  margin:0 5px;
+}
+
+.owl-dot span{
+  width:10px;
+  height:10px;
+  background:#cfcfcf;
+  display:block;
+  border-radius:50%;
+  transition:all 0.3s ease;
+}
+
+/* Active Dot */
+.owl-dot.active span{
+  background:rgba(var(--main-color), 1);     /* same red like card */
+  width:22px;
+  border-radius:20px;
+}
+
+/* Hover */
+.owl-dot:hover span{
+  background:rgba(var(--main-color), 1);
+}
